@@ -186,6 +186,6 @@ As part of the internship requirements, I documented this task and the knowledge
 
 🔗 View the LinkedIn post here:
 
-[[Task 02 - Customer Segmentation using K-Means Clustering](https://www.linkedin.com/posts/your-post-link-here)](https://www.linkedin.com/posts/harshal4902_machinelearning-datascience-python-ugcPost-7467217528977625088-5RaX/)
+https://www.linkedin.com/posts/harshal4902_machinelearning-datascience-python-ugcPost-7467217528977625088-5RaX/
 
 #MachineLearning #Python #KMeans #Clustering #CustomerSegmentation #DataScience #ScikitLearn #ProdigyInfoTech #Internship
