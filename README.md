@@ -1,18 +1,5 @@
-# PRODIGY_ML_02
 
 # Customer Segmentation using K-Means Clustering
-
-## Internship Details
-
-- Company: Prodigy InfoTech
-- Track Code: ML
-- Task Number: 02
-- Intern Name: Harshal Laxman Yaravalkar
-- Domain: Machine Learning
-- Duration: 1 Month
-- Mentor: Prodigy InfoTech Team
-
----
 
 ## Task Objective
 
@@ -161,7 +148,7 @@ The project successfully segmented customers into meaningful groups, making it e
 1. Clone the repository
 
 ```bash
-git clone https://github.com/harshalyaravalkar/PRODIGY_ML_02.git
+git clone https://github.com/harshalyaravalkar/Customer_Segmentation_K-means.git
 ```
 
 2. Install dependencies
